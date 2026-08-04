@@ -25,7 +25,7 @@ app.get('/', (req, res) => {
 });
 
 //connect to the mongdb database 
-mongoose.connect("mongodb+srv://admin:4afJyhTbSLnCGKRu@gymmember.upervof.mongodb.net/?retryWrites=true&w=majority&appName=GymMember")
+mongoose.connect("redacted")
 .then(() =>{
     console.log("Connected to db"); //confirm connection in console
 })
