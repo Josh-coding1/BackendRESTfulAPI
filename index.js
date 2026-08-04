@@ -32,10 +32,3 @@ mongoose.connect("redacted")
 .catch(() => { 
     console.log("Connection failed"); //connection failed print this to console
 });
-
-
-/*
- References 
-  ->https://www.youtube.com/watch?v=_7UQPve99r4&t=32s
-  ->https://www.youtube.com/watch?v=9OfL9H6AmhQ
-  */
